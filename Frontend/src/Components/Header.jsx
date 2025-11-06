@@ -1,10 +1,11 @@
 import React, { useContext } from 'react'
 import { assets } from '../assets/assets'
 import { AppContent } from '../context/AppContext'
+import { useNavigate } from "react-router-dom";
 
 const Header = () => {
   const { userData } = useContext(AppContent);
-
+ const navigate = useNavigate();
   return (
    
     <div className='w-full flex flex-col items-start mt-20 px-4 sm:pl-20 text-left text-white z-20 relative'>
@@ -36,7 +37,7 @@ const Header = () => {
       </p>
 
      
-      <button className='bg-white text-teal-600 rounded-full px-8 py-3 font-semibold hover:bg-gray-200 transition-all shadow-lg'>
+      <button className='bg-white text-teal-600 rounded-full px-8 py-3 font-semibold hover:bg-gray-200 transition-all shadow-lg' onClick={() => navigate("/input")}>
         Get Started
       </button>
     </div>

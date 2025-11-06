@@ -5,6 +5,10 @@ import robot from '../assets/robot.png';
 import person from '../assets/person.png';
 import lock from '../assets/lock.png';
 import mail from '../assets/mail.png';
+import trip from '../assets/travel-women.jpg';
+import best_trip from '../assets/best_trip.jpg';
+import best from '../assets/best.jpeg';
+import pexel from '../assets/pexel.jpg';
 export const assets = {
     travel,
     arrow_icon,
@@ -13,4 +17,8 @@ export const assets = {
     person,
     lock,
     mail,
+    best_trip,
+    trip,
+    best,
+    pexel,
 }
